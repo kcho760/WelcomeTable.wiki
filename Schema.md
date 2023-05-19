@@ -1,1 +1,59 @@
-Placeholder
+Users
+| column name                            | data-type                   | details                                        |
+|----------------------------------------|-----------------------------|------------------------------------------------|
+| id                                     | bigint                      | not null, primary key                          |
+| username                               | string                      | not null, indexed, unique                      |
+| email                                  | string                      | not null, indexed, unique                      |
+| password\_digest                       | string                      | not null                                       |
+| session\_token                         | string                      | not null, indexed, unique                      |
+
+Index on username, unique: true
+Index on email, unique: true
+Index on session_token, unique: true
+has_many reviews
+has_many favorites
+
+Restaurants
+| Column Name | Data Type | Details                 |
+|-------------|-----------|-------------------------|
+| id          | bigint    | not null, primary key   |
+| name        | string    | not null                |
+| address     | string    | not null                |
+| city        | string    | not null                |
+| state       | string    | not null                |
+| cuisine     | string    | not null                |
+| rating      | float     |                         |
+| phone       | string    |                         |
+| website     | string    |                         |
+| price       | string    |                         |
+
+Index on name, unique: true
+Index on cuisine
+has_many reviews
+
+
+Reviews
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | bigint    | not null, primary key          |
+| author_id   | integer   | not null, foreign key          |
+| restaurant_id | integer  | not null, foreign key          |
+| body        | string    |                                |
+
+Index on author_id, unique: true
+author_id references users
+restaurant_id references restaurants
+belongs_to :author, class_name: 'User'
+belongs_to :restaurant
+
+Favorites
+| column name   | data-type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | bigint    | not null, primary key          |
+| user_id       | bigint    | not null, indexed, foreign key |
+| restaurant_id | bigint    | not null, indexed, foreign key |
+
+Index on [:user_id, :restaurant_id], unique: true
+user_id references users
+restaurant_id references restaurants
+belongs_to user
