@@ -1,4 +1,7 @@
-#Welcome to the OpenTableau wiki!
+# Welcome to the OpenTableau wiki!
+
+This is the wiki outlining the design of my OpenTable Clone
+See links below to be directed to each page.
 
 # OpenTableau Design Documents
 
