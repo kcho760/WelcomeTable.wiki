@@ -7,11 +7,23 @@ OpenTableau is a full-stack clone project that seeks to replicate the functions 
 ### 1) Hosting
 
 ### 2) New account sign-up, Login, Demo User
+* User is able to create a new account.
+* Logged in Users are able to make reservations, mark restaurants as favorites, leave reviews, update their profile page.
+* User can use a demo login to use the site temporarily.
 
-### 3) Restaurant Reviews: Stars, Category Scores(Food, Service, Ambiance, Value), Written Reviews, Uploaded Pictures, Bookmark Restaurants, Google Maps Location Pin
+### 3)Stars, Category Scores(Food, Service, Ambiance, Value), Written Reviews, Uploaded Pictures, Bookmark Restaurants, Google Maps Location Pin
+* Signed in Users can leave a review on the restaurant's page and bookmark the restaurant as a favorite.
+* The restaurant's location can be seen on Google Maps.
+* The restaurant's page will have it's average star value and average category scores.
+
 
 ### 4) User Profile, Dining History, Bookmarked Restaurants
+* Signed in users are able to update their profile pages
+* A list of places they have made reservations will be viewable.
+* A separate list of favorite restaurants will be viewable from their profile page.
 
 ### 5) Reservation System, Splash Page, Restaurant Categories, Restaurant Search
+* Splash page will have nearby restaurants and a search function for the restaurant's name, category, or location. (User will input party size, time and date to check for availability)
+* Reservation times have to be available for the time-slot to show for reservations
 
 ### 6) Production README
