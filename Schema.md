@@ -1,4 +1,4 @@
-Users
+# Users
 | column name                            | data-type                   | details                                        |
 |----------------------------------------|-----------------------------|------------------------------------------------|
 | id                                     | bigint                      | not null, primary key                          |
@@ -7,13 +7,13 @@ Users
 | password\_digest                       | string                      | not null                                       |
 | session\_token                         | string                      | not null, indexed, unique                      |
 
-Index on username, unique: true
-Index on email, unique: true
-Index on session_token, unique: true
-has_many reviews
-has_many favorites
+* Index on username, unique: true
+* Index on email, unique: true
+* Index on session_token, unique: true
+* has_many reviews
+* has_many favorites
 
-Restaurants
+# Restaurants
 | Column Name | Data Type | Details                 |
 |-------------|-----------|-------------------------|
 | id          | bigint    | not null, primary key   |
@@ -27,12 +27,12 @@ Restaurants
 | website     | string    |                         |
 | price       | string    |                         |
 
-Index on name, unique: true
-Index on cuisine
-has_many reviews
+* Index on name, unique: true
+* Index on cuisine
+* has_many reviews
 
 
-Reviews
+# Reviews
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
@@ -40,20 +40,20 @@ Reviews
 | restaurant_id | integer  | not null, foreign key          |
 | body        | string    |                                |
 
-Index on author_id, unique: true
-author_id references users
-restaurant_id references restaurants
-belongs_to :author, class_name: 'User'
-belongs_to :restaurant
+* Index on author_id, unique: true
+* author_id references users
+* restaurant_id references restaurants
+* belongs_to :author, class_name: 'User'
+* belongs_to :restaurant
 
-Favorites
+# Favorites
 | column name   | data-type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | bigint    | not null, primary key          |
 | user_id       | bigint    | not null, indexed, foreign key |
 | restaurant_id | bigint    | not null, indexed, foreign key |
 
-Index on [:user_id, :restaurant_id], unique: true
-user_id references users
-restaurant_id references restaurants
-belongs_to user
+* Index on [:user_id, :restaurant_id], unique: true
+* user_id references users
+* restaurant_id references restaurants
+* belongs_to user
