@@ -23,18 +23,18 @@ Reservations System
 * Confirmation of reservation screen
 * Updates available time slots and adds to user's reservation list.
 
-### 4) Restaurant Page (2 days)
+### 5) Restaurant Page (2 days)
 Stars, Category Scores(Food, Service, Ambiance, Value), Written Reviews, Uploaded Pictures, Bookmark Restaurants, Google Maps Location Pin
 * Signed in Users can leave a review on the restaurant's page and bookmark the restaurant as a favorite.
 * The restaurant's location can be seen on Google Maps.
 * The restaurant's page will have it's average star value and average category scores.
 
 
-### 5) User Profile (1 days)
+### 6) User Profile (1 days)
 User Profile, Dining History, Bookmarked Restaurants
 * Signed in users are able to update their profile pages
 * A list of places they have made reservations will be viewable.
 * A separate list of favorite restaurants will be viewable from their profile page.
 
 
-### 6) Production README (0.5 days)
+### 7) Production README (0.5 days)
