@@ -13,10 +13,15 @@ New account sign-up, Login, Demo User
 * Logged in Users are able to make reservations, mark restaurants as favorites, leave reviews, update their profile page.
 * User can use a demo login to use the site temporarily.
 
-### 3) Splash Page (3 days)
-Reservation System, Splash Page, Restaurant Categories, Restaurant Search
+### 3) Splash Page (2 days)
+Splash Page, Restaurant Discovery, Restaurant Search
 * Splash page will have nearby restaurants and a search function for the restaurant's name, category, or location. (User will input party size, time and date to check for availability)
+
+### 4) Reservation System(2 days)
+Reservations System
 * Reservation times have to be available for the time-slot to show for reservations
+* Confirmation of reservation screen
+* Updates available time slots and adds to user's reservation list.
 
 ### 4) Restaurant Page (2 days)
 Stars, Category Scores(Food, Service, Ambiance, Value), Written Reviews, Uploaded Pictures, Bookmark Restaurants, Google Maps Location Pin
@@ -25,7 +30,7 @@ Stars, Category Scores(Food, Service, Ambiance, Value), Written Reviews, Uploade
 * The restaurant's page will have it's average star value and average category scores.
 
 
-### 5) User Profile (2 days)
+### 5) User Profile (1 days)
 User Profile, Dining History, Bookmarked Restaurants
 * Signed in users are able to update their profile pages
 * A list of places they have made reservations will be viewable.
