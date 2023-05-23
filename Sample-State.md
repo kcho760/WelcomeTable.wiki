@@ -1,4 +1,5 @@
-```javascript{
+```javascript
+{
     entities: {
         users: {
             1: {
@@ -106,4 +107,5 @@
         signup: ["Username cannot be empty", "Password cannot be empty", "Password must be 6 characters"]
     },
     session: {currentUserId: 1}
-}```
+}
+```
