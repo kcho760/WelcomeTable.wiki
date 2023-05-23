@@ -21,13 +21,14 @@
 | address     | string    | not null                |
 | city        | string    | not null                |
 | state       | string    | not null                |
+| zip_code    | bigint    | not null                |
 | cuisine     | string    | not null                |
 | rating      | float     |                         |
 | phone       | string    |                         |
 | website     | string    |                         |
 | price       | string    |                         |
 
-* Index on name, unique: true
+* Index on name
 * Index on cuisine
 * has_many reviews
 
