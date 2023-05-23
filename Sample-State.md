@@ -31,8 +31,8 @@
                 zipCode: "10014",
                 cuisine: "Korean",
                 rating: 5.0,
-                phone: "(855) 444-0836"
-                website: "https://www.genesishouse.com"
+                phone: "(855) 444-0836",
+                website: "https://www.genesishouse.com",
                 price: "$$$$"
             },
 
