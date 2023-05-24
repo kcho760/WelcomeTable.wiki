@@ -20,4 +20,15 @@
 * GET /api/restaurants?city=:city -retrieves all restaurants by city
 
 ## reservations
-* GET /api/
+* GET /api/reservations -retrieves all reservations
+* GET /api/reservations/:id -retrieves reservation by id
+* POST /api/reservations -creates a new reservation
+* PUT /api/reservations/:id -updates an existing reservation
+* DELETE /api/reservations/:id -deletes a reservation by id
+
+## reviews
+* GET /api/reviews -retrieves all reviews
+* GET /api/reviews/:id -retrieves review by ID
+* POST /api/reviews -creates a new review
+* PUT /api/reviews/:id -updates an existing review
+* DELETE /api/reviews/:id -deletes a review by ID
