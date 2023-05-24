@@ -1,5 +1,7 @@
 # Welcome to the OpenTableau wiki!
 
+[Live Link](Placeholder)
+
 This is the wiki outlining the design of my OpenTable Clone
 See links below to be directed to each page.
 
