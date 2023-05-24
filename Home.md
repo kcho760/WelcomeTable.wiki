@@ -9,6 +9,8 @@ See links below to be directed to each page.
 
 * [Backend Routes](https://github.com/kcho760/OpenTableau/wiki/Backend-Routes)
 
+* [Front-end Routes](https://github.com/kcho760/OpenTableau/wiki/Front-end-Routes)
+
 * [Sample State](https://github.com/kcho760/OpenTableau/wiki/Sample-State)
 
 * [Schema](https://github.com/kcho760/OpenTableau/wiki/Schema)
