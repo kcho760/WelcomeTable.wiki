@@ -5,7 +5,7 @@
 # API Endpoints
 ---
 ## users
-* GET /api/user -retrieves user information, current reservations, places they've dined
+* `GET /api/user` -retrieves user information, current reservations, places they've dined
 * POST /api/user -Sign up
 
 ## session
