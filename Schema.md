@@ -12,8 +12,8 @@
 * Index on `username`, unique: true
 * Index on `email`, unique: true
 * Index on `session_token`, unique: true
-* `has_many` `reviews`
-* `has_many` `favorites`
+* `has_many reviews`
+* `has_many favorites`
 
 
 # `restaurants`
@@ -38,7 +38,7 @@
 
 * Index on `name`
 * Index on `cuisine`
-* `has_many` `reviews`
+* `has_many reviews`
 
 # `reservations`
 | Column Name       | Data Type | Details                              |
@@ -55,8 +55,8 @@
 
 * Index on `user_id`
 * Index on `restaurant_id`
-* `belongs_to` `user`, class_name: 'User'
-* `belongs_to` `restaurant`, class_name: 'Restaurant'
+* `belongs_to user`
+* `belongs_to restaurant`
 
 # `reviews`
 | Column Name     | Data Type | Details                              |
@@ -76,8 +76,8 @@
 * Index on `author_id`, unique: true
 * `author_id` references `users`
 * `restaurant_id` references `restaurants`
-* `belongs_to` `author`, class_name: 'User'
-* `belongs_to` `restaurant`, class_name: 'Restaurant'
+* `belongs_to author` 
+* `belongs_to restaurant` 
 
 
 # `favorites`
@@ -92,5 +92,5 @@
 * Index on [`user_id`, `restaurant_id`], unique: true
 * `user_id` references `users`
 * `restaurant_id` references `restaurants`
-* `belongs_to` `user`, class_name: 'User'
-* `belongs_to` `restaurant`, class_name: 'Restaurant'
+* `belongs_to user`
+* `belongs_to restaurant` 
