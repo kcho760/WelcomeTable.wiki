@@ -13,24 +13,27 @@
 * has_many reviews
 * has_many favorites
 
-# Restaurants
-| Column Name | Data Type | Details                 |
-|-------------|-----------|-------------------------|
-| id          | bigint    | not null, primary key   |
-| name        | string    | not null                |
-| address     | string    | not null                |
-| city        | string    | not null                |
-| state       | string    | not null                |
-| zip_code    | bigint    | not null                |
-| cuisine     | string    | not null                |
-| rating      | float     |                         |
-| phone       | string    |                         |
-| website     | string    |                         |
-| price       | string    |                         |
+| Column Name      | Data Type | Details                 |
+|------------------|-----------|-------------------------|
+| id               | bigint    | not null, primary key   |
+| name             | string    | not null                |
+| address          | string    | not null                |
+| city             | string    | not null                |
+| state            | string    | not null                |
+| zip_code         | bigint    | not null                |
+| cuisine          | string    | not null                |
+| food_rating      | float     |                         |
+| service_rating   | float     |                         |
+| ambience_rating  | float     |                         |
+| value_rating     | float     |                         |
+| phone            | string    |                         |
+| website          | string    |                         |
+| price            | string    |                         |
 
 * Index on name
 * Index on cuisine
 * has_many reviews
+
 
 
 # Reservations
@@ -49,20 +52,24 @@
 * belongs_to :user, class_name: 'User'
 * belongs_to :restaurant, class_name: 'Restaurant'
 
-
 # Reviews
-| Column Name | Data Type | Details                        |
-|-------------|-----------|--------------------------------|
-| id          | bigint    | not null, primary key          |
-| author_id   | integer   | not null, foreign key          |
-| restaurant_id | integer  | not null, foreign key          |
-| body        | string    |                                |
+| Column Name    | Data Type | Details                        |
+|----------------|-----------|--------------------------------|
+| id             | bigint    | not null, primary key          |
+| author_id      | integer   | not null, foreign key          |
+| restaurant_id  | integer   | not null, foreign key          |
+| body           | string    |                                |
+| food_rating    | integer   | not null                       |
+| service_rating | integer   | not null                       |
+| ambience_rating| integer   | not null                       |
+| value_rating   | integer   | not null                       |
 
 * Index on author_id, unique: true
 * author_id references users
 * restaurant_id references restaurants
 * belongs_to :author, class_name: 'User'
 * belongs_to :restaurant, class_name: 'Restaurant'
+
 
 # Favorites
 | column name   | data-type | details                        |
