@@ -31,4 +31,4 @@
 * `GET /api/reviews/:id` -retrieves review by ID
 * `POST /api/reviews` -creates a new review
 * `PUT /api/reviews/:id` -updates an existing review
-* D`ELETE /api/reviews/:id` -deletes a review by ID
+* `DELETE /api/reviews/:id` -deletes a review by ID
