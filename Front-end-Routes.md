@@ -1,6 +1,6 @@
 # Front-end Routes
 ---
-* '/' 
+* `/` 
    * 'splash'
    * 'restaurantIndex'
       * 'restaurantIndexItem'
