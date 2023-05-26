@@ -2,11 +2,7 @@
 ---
 * `/` 
    * `splash`
-
-* `/login`
-   * `sessionForm`
-* `/signup`
-   * `sessionForm`
+   * `sessionForm` (login/sign up modal)
 
 * `/restaurants/:restaurantId`
    * `reviewsIndex`
