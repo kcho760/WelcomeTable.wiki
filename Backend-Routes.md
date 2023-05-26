@@ -16,8 +16,7 @@
 ## restaurants
 * `GET /api/restaurants` -retrieves all restaurants
 * `GET /api/restaurants/:id` -retrieves restaurant by id
-* `GET /api/restaurants?cuisine=:cuisine` -retrieves all restaurants of specific cuisine
-* `GET /api/restaurants?city=:city` -retrieves all restaurants by specific city
+
 
 ## reservations
 * `GET /api/reservations/:id` -retrieves reservation by id
