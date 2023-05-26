@@ -2,8 +2,6 @@
 ---
 * `/` 
    * `splash`
-   * `restaurantIndex`
-      * `restaurantIndexItem`
 
 * `/login`
    * `sessionForm`
