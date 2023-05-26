@@ -8,6 +8,7 @@ Users will be able to create their own profiles, search for restaurants, make re
 ### 1) Hosting (0.5 days)
 
 ### 2) Restaurants (3 days)
+* main feed
 * Individual restaurant show pages
 * Splash page with nearby restaurants
 
