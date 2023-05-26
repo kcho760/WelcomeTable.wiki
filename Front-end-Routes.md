@@ -13,6 +13,9 @@
 * `/restaurants/:restaurantId`
    * `reviewsIndex`
       * `reviewIndexItem`
+   * `restaurantShow`
+      * `reservationForm`
+
 
 * `/users/:userId`
    * `profilePage`
